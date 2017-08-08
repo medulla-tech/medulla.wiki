@@ -1,1 +1,3 @@
-Welcome to the pulse2 wiki!
+This is the list of the javascript libraries used in Pulse2.
+
+
