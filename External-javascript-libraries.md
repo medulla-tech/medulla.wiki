@@ -11,3 +11,4 @@ This is the list of the javascript libraries used in Pulse2.
 |   | 1.13 | web/modules/guacamole/lib/jquery.multiselect.js |
 | jquery.maskedinput  | 1.3 | web/modules/backuppc/lib/jquery.maskedinput-1.3.min.js |
 |   | 1.3| web/modules/guacamole/lib/jquery.maskedinput-1.3.min.js |
+|  noVNC | 1.2| web/modules/msc/noVNC |
