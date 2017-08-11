@@ -3,8 +3,8 @@
 - [Where can I get help?](#pulse-help)
 
 #### Pulse requirements
-- [Pulse can run on virtual machine or physical server?](#pulse-on-vm)
-- [Pulse can run on which hypervisor?](#pulse-hypervisor)
+- [Can Pulse run on virtual machines or physical servers?](#pulse-on-vm)
+- [On which hypervisors can Pulse run?](#pulse-hypervisor)
 - [Minimum RAM memory to run Pulse?](#pulse-memory)
 
 #### Pulse clients
@@ -28,13 +28,15 @@ Then install the latest stable Debian (on a VM or physical machine) and head to 
 
 ***
 #### Pulse requirements
-**<a name="pulse-on-vm"></a>Pulse can run on virtual machine or physical server?**
+**<a name="pulse-on-vm"></a>Can Pulse run on virtual machines or physical servers?**
 
-Pulse runs regardless on virtual machine or physical server.
+Pulse runs on virtual machines or physical servers.
 
-**<a name="pulse-hypervisor"></a>Pulse can run on which hypervisor?**
+**<a name="pulse-hypervisor"></a>On which hypervisors can Pulse run?**
 
-Pulse runs regardless on any hypervisor (KVM, VMware vSphere / ESXi, Red Hat Enterprise Virtualization, Microsoft Windows Server, Xen)
+Pulse runs on any hypervisor (KVM, VMware vSphere / ESXi, Red Hat Enterprise Virtualization, Microsoft Windows Server, Xen)
+
+If you want to try Pulse out on your own PC, you can use VirtualBox.
 
 **<a name="pulse-memory"></a>Minimum RAM memory to run Pulse?**
 
