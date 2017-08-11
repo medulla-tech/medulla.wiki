@@ -68,8 +68,7 @@ Pulse support
 
 - Add the following configuration to /var/lib/pulse2/clients/win32/pulse2-win32-agents-installer.nsi.in next to `Create installation command line `
 
-`; SET ALTERNATIVE VNC PORT 5999`
-
+`; SET ALTERNATIVE VNC PORT 5999`  
 `StrCpy $0 '$0 SET_RFBPORT=1 VALUE_OF_RFBPORT=5999'`
 - Generate new agent 
 
