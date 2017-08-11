@@ -13,8 +13,10 @@
 #### Pulse Remote desktop
 - [How change the listening port?](#pulse-remote-port)
 
+
 ***
 #### I want to try Pulse out
+
 **<a name="pulse-try"></a>Where can I start?**
 
 Definitely here! First read the FAQs.
@@ -27,8 +29,10 @@ Then install the latest stable Debian (on a VM or physical machine) and head to 
 - On the forum: [forum.pulse2.fr](http://forum.pulse2.fr)
 - On IRC: [irc.freenode.net #pulse-en](http://webchat.freenode.net?channels=%23pulse-en) and [irc.freenode.net #pulse-fr](http://webchat.freenode.net?channels=%23pulse-fr)
 
+
 ***
 #### Pulse requirements
+
 **<a name="pulse-on-vm"></a>Can Pulse run on virtual machines or physical servers?**
 
 Pulse runs on virtual machines or physical servers.
@@ -45,8 +49,10 @@ If you want to try Pulse out on your own PC, you can use VirtualBox.
 
 Pulse needs a minimum of 1G of RAM.
 
+
 ***
 #### Pulse clients
+
 **<a name="pulse-client"></a>Which type of client Pulse handles?**
 
 Pulse support 
@@ -54,8 +60,10 @@ Pulse support
 - all different flavor of Linux, Unix
 - all different flavor of Mac OSx
 
+
 ***
 #### Pulse Remote desktop
+
 **<a name="pulse-remote-port"></a>How change the listening port?**
 
 - Add the following configuration to /var/lib/pulse2/clients/win32/pulse2-win32-agents-installer.nsi.in next to `Create installation command line `
