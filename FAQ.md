@@ -1,3 +1,7 @@
+#### Where can I get help?
+- On the forum: [http://forum.pulse2.fr](http://forum.pulse2.fr)
+- On IRC: [irc.freenode.net #pulse-en](http://freenode.net) and [irc.freenode.net #pulse-fr](http://freenode.net)
+
 #### Pulse requirements
 - [Pulse can run on virtual machine or physical server?](#pulse-on-vm)
 - [Pulse can run on which hypervisor?](#pulse-hypervisor)
@@ -54,4 +58,3 @@ Pulse support
 `# vnc_port = 5900`
 
 `vnc_port = 5999`
-
