@@ -21,6 +21,7 @@ Definitely here! First read the FAQs.
 
 Then install the latest stable Debian (on a VM or physical machine) and head to [git.siveo.net](https://git.siveo.net)
 
+
 **<a name="pulse-help"></a>Where can I get help?**
 
 - On the forum: [forum.pulse2.fr](http://forum.pulse2.fr)
@@ -32,11 +33,13 @@ Then install the latest stable Debian (on a VM or physical machine) and head to 
 
 Pulse runs on virtual machines or physical servers.
 
+
 **<a name="pulse-hypervisor"></a>On which hypervisors can Pulse run?**
 
 Pulse runs on any hypervisor (KVM, VMware vSphere / ESXi, Red Hat Enterprise Virtualization, Microsoft Windows Server, Xen)
 
 If you want to try Pulse out on your own PC, you can use VirtualBox.
+
 
 **<a name="pulse-memory"></a>Minimum RAM memory to run Pulse?**
 
