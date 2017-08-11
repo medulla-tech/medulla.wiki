@@ -1,6 +1,6 @@
 #### Where can I get help?
 - On the forum: [http://forum.pulse2.fr](http://forum.pulse2.fr)
-- On IRC: [irc.freenode.net #pulse-en](http://freenode.net) and [irc.freenode.net #pulse-fr](http://freenode.net)
+- On IRC: [irc.freenode.net #pulse-en](http://webchat.freenode.net?channels=%23pulse-en) and [irc.freenode.net #pulse-fr](http://webchat.freenode.net?channels=%23pulse-fr)
 
 #### Pulse requirements
 - [Pulse can run on virtual machine or physical server?](#pulse-on-vm)
