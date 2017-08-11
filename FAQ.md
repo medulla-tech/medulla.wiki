@@ -1,4 +1,4 @@
-#### I want to try out Pulse
+#### I want to try Pulse out
 - [Where can I start?](#pulse-try)
 - [Where can I get help?](#pulse-help)
 
@@ -14,7 +14,7 @@
 - [How change the listening port?](#pulse-remote-port)
 
 ***
-#### I want to try out Pulse
+#### I want to try Pulse out
 **<a name="pulse-try"></a>Where can I start?**
 
 Definitely here! First read the FAQs.
