@@ -1,6 +1,6 @@
-#### Where can I get help?
-- On the forum: [http://forum.pulse2.fr](http://forum.pulse2.fr)
-- On IRC: [irc.freenode.net #pulse-en](http://webchat.freenode.net?channels=%23pulse-en) and [irc.freenode.net #pulse-fr](http://webchat.freenode.net?channels=%23pulse-fr)
+#### I want to try out Pulse
+- [Where can I start?](#pulse-try)
+- [Where can I get help?](#pulse-help)
 
 #### Pulse requirements
 - [Pulse can run on virtual machine or physical server?](#pulse-on-vm)
@@ -14,6 +14,18 @@
 - [How change the listening port?](#pulse-remote-port)
 
 ***
+#### I want to try out Pulse
+**<a name="pulse-try"></a>Where can I start?**
+
+Definitely here! First read the FAQs.
+
+Then install a Debian machine and head to [git.siveo.net](https://git.siveo.net)
+
+**<a name="pulse-help"></a>Where can I get help?**
+
+- On the forum: [forum.pulse2.fr](http://forum.pulse2.fr)
+- On IRC: [irc.freenode.net #pulse-en](http://webchat.freenode.net?channels=%23pulse-en) and [irc.freenode.net #pulse-fr](http://webchat.freenode.net?channels=%23pulse-fr)
+
 #### Pulse requirements
 **<a name="pulse-on-vm"></a>Pulse can run on virtual machine or physical server?**
 
