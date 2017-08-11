@@ -79,6 +79,6 @@ Pulse support
 - Add the following configuration to /etc/mmc/plugins/msc.ini.local
 
 >[web]  
-> # the port to use to connect to a VNC  
-> # vnc_port = 5900  
-> vnc_port = 5999  
+>\# the port to use to connect to a VNC  
+>\# vnc_port = 5900  
+>vnc_port = 5999  
