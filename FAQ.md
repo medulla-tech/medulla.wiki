@@ -19,13 +19,14 @@
 
 Definitely here! First read the FAQs.
 
-Then install a Debian machine and head to [git.siveo.net](https://git.siveo.net)
+Then install the latest stable Debian (on a VM or physical machine) and head to [git.siveo.net](https://git.siveo.net)
 
 **<a name="pulse-help"></a>Where can I get help?**
 
 - On the forum: [forum.pulse2.fr](http://forum.pulse2.fr)
 - On IRC: [irc.freenode.net #pulse-en](http://webchat.freenode.net?channels=%23pulse-en) and [irc.freenode.net #pulse-fr](http://webchat.freenode.net?channels=%23pulse-fr)
 
+***
 #### Pulse requirements
 **<a name="pulse-on-vm"></a>Pulse can run on virtual machine or physical server?**
 
@@ -48,6 +49,7 @@ Pulse support
 - all different flavor of Linux, Unix
 - all different flavor of Mac OSx
 
+***
 #### Pulse Remote desktop
 **<a name="pulse-remote-port"></a>How change the listening port?**
 
