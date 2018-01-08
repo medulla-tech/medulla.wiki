@@ -21,9 +21,9 @@ Check in /var/log/apache2/error.log for any errors.
 **<a name="error-talking-glpi"></a>An error occurred while talking with GLPI**
 
 Inventories are not forwarded to GLPI and the pulse2-inventory-server.log shows:
-GlpiProxy> An error occurred while talking with GLPI (details follow)
-2018-01-08 09:48:16,980 DEBUG <GlpiProxy> Raw error was: 
-2018-01-08 09:48:16,980 DEBUG <GlpiProxy> With exception: no element found: line 1, column 0
+>GlpiProxy> An error occurred while talking with GLPI (details follow)
+>2018-01-08 09:48:16,980 DEBUG <GlpiProxy> Raw error was: 
+>2018-01-08 09:48:16,980 DEBUG <GlpiProxy> With exception: no element found: line 1, column 0
 
 The response expected is in xml format, but the actual response is not. This happens when for example Apache replies with an error message.
 
