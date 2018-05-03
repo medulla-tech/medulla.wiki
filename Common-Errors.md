@@ -1,6 +1,7 @@
 #### Packaging 
 - [Upload fails when trying to create a package](#pkg-upload-fails)
 - [An error occurred while talking with GLPI](#error-talking-glpi)
+- [Error -3 while decompressing: incorrect header check](#error-incorrect-header)
 
 
 ***
@@ -28,3 +29,14 @@ Inventories are not forwarded to GLPI and the pulse2-inventory-server.log shows:
 The response expected is in xml format, but the actual response is not. This happens when for example Apache replies with an error message.
 
 Make sure that Apache is properly configured and that the URLs configured in inventory-server.ini.local correspond to the installation. (eg. https instead of http)
+
+***
+
+**<a name="error-incorrect-header"></a>Error -3 while decompressing: incorrect header check**
+
+Inventories are not forwarded to GLPI and the pulse2-inventory-server.log shows:
+>2018-05-02 11:51:22,190 ERROR Failed while decompressing the request from 127.0.0.1.
+>2018-05-02 11:51:22,195 ERROR Error -3 while decompressing: incorrect header check
+
+The most likely cause is that the setup of GLPI or FusionInventory is not complete.
+Log on to GLPI and complete the setup.
