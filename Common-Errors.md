@@ -42,4 +42,4 @@ The most likely cause is that the setup of GLPI or FusionInventory is not comple
 Log on to GLPI and complete the setup.
 
 To check the real error, run 
-wget http://<pulse_server>/glpi//plugins/fusioninventory/front/plugin_fusioninventory.communication.php
+>wget http://<pulse_server>/glpi//plugins/fusioninventory/front/plugin_fusioninventory.communication.php
