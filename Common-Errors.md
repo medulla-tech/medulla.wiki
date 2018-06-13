@@ -52,5 +52,6 @@ To check the real error, run
 Pulse cannot access GLPI's REST API. To find out what exactly the problem is:
 1. Generate the base64 string containing username:password that is used to access GLPI as defined in /etc/mmc/plugins/glpi.ini.local parameters [webservices]/glpi_username and [webservices]/glpi_password:
 >echo -n "<glpi_username>:<glpi_password>" |base64
-2. Try to connect to the API:
->curl -X GET -H 'Content-Type: application/json' -H "Authorization: Basic <base64_string_generated>" '<GLPI_REST_API_URL>/initSession'
+2. Try to connect to the API using the base64 string generated above and the API URL as defined in /etc/mmc/plugins/glpi.ini.local parameters [webservices]/glpi_base_url
+>curl -X GET -H 'Content-Type: application/json' -H "Authorization: Basic <base64_string_generated>" '<glpi_rest_api_url>/initSession'
+3. Check the error received and configure GLPI accordingly
