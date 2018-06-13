@@ -2,6 +2,7 @@
 - [Upload fails when trying to create a package](#pkg-upload-fails)
 - [An error occurred while talking with GLPI](#error-talking-glpi)
 - [Error -3 while decompressing: incorrect header check](#error-incorrect-header)
+- [Traceback while deleting a machine: local variable 'sessionwebservice' referenced before assignment](#error-session-webservice)
 
 
 ***
@@ -43,3 +44,13 @@ Log on to GLPI and complete the setup.
 
 To check the real error, run 
 >wget http://<pulse_server>/glpi//plugins/fusioninventory/front/plugin_fusioninventory.communication.php
+
+***
+
+**<a name="error-session-webservice"></a>Traceback while deleting a machine: local variable 'sessionwebservice' referenced before assignment**
+
+Pulse cannot access GLPI's REST API. To find out what exactly the problem is:
+1. Generate the base64 string containing username:password that is used to access GLPI as defined in /etc/mmc/plugins/glpi.ini.local parameters [webservices]/glpi_username and [webservices]/glpi_password:
+>echo -n "<glpi_username>:<glpi_password>" |base64
+2. Try to connect to the API:
+>curl -X GET -H 'Content-Type: application/json' -H "Authorization: Basic <base64_string_generated>" '<GLPI_REST_API_URL>/initSession'
