@@ -63,11 +63,17 @@ Pulse cannot access GLPI's REST API. To find out what exactly the problem is:
 Machine agent does not configure itself and an error of the following type occurs in xmpp-agent.log
 
 `<presence from="configmaster@conference.pulse/w10-1-rah_9c" to="conf0iaujoggrr@pulse/conf6t0axve0fo" type="error" xml:lang="en">`
+
 	`<x xmlns="http://jabber.org/protocol/muc">`
+
 		`<password>Hv1DMmBFBhhS</password>`
+
 		`<history maxchars="0"/>`
+
 	`</x>`
+
 	`<error code="401" type="auth">`
+
 		`<not-authorized xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>`
 		`<text xmlns="urn:ietf:params:xml:ns:xmpp-stanzas">Incorrect password</text>`
 	`</error>`
