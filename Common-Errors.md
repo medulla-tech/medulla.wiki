@@ -3,6 +3,7 @@
 - [An error occurred while talking with GLPI](#error-talking-glpi)
 - [Error -3 while decompressing: incorrect header check](#error-incorrect-header)
 - [Traceback while deleting a machine: local variable 'sessionwebservice' referenced before assignment](#error-session-webservice)
+- [XMPP incorrect password error](#xmpp-incorrect-password)
 
 
 ***
@@ -55,3 +56,31 @@ Pulse cannot access GLPI's REST API. To find out what exactly the problem is:
 2. Try to connect to the API using the base64 string generated above and the API URL as defined in /etc/mmc/plugins/glpi.ini.local parameters [webservices]/glpi_base_url:
 >curl -X GET -H 'Content-Type: application/json' -H "Authorization: Basic <base64_string_generated>" '<glpi_rest_api_url>/initSession'
 3. Check the error received and configure GLPI accordingly
+
+***
+
+**<a name="xmpp-incorrect-password"></a>XMPP incorrect password error**
+Machine agent does not configure itself and an error of the following type occurs in xmpp-agent.log
+><presence from="configmaster@conference.pulse/w10-1-rah_9c" to="conf0iaujoggrr@pulse/conf6t0axve0fo" type="error" xml:lang="en">
+>	<x xmlns="http://jabber.org/protocol/muc">
+>		<password>ojngjghsjfha</password>
+>		<history maxchars="0"/>
+>	</x>
+>	<error code="401" type="auth">
+>		<not-authorized xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+>		<text xmlns="urn:ietf:params:xml:ns:xmpp-stanzas">Incorrect password</text>
+>	</error>
+>	<x xmlns="http://jabber.org/protocol/muc#user">
+>		<item/>
+>	</x>
+>	<nick xmlns="http://jabber.org/protocol/nick"/>
+></presence>
+
+This usually happens when a server has been migrated and the initial configuration does not have the same password.
+Make sure the password in ejabberd.yml in the following section is correct: _mod_muc / default_room_options / password_
+To resolve it, stop mmc-agent and destroy the room named configmaster
+>systemctl stop mmc-agent
+>ejabberdctl destroy_room configmaster conference.pulse
+>systemctl start mmc-agent
+
+***
