@@ -61,20 +61,20 @@ Pulse cannot access GLPI's REST API. To find out what exactly the problem is:
 
 **<a name="xmpp-incorrect-password"></a>XMPP incorrect password error**
 Machine agent does not configure itself and an error of the following type occurs in xmpp-agent.log
-><presence from="configmaster@conference.pulse/w10-1-rah_9c" to="conf0iaujoggrr@pulse/conf6t0axve0fo" type="error" xml:lang="en">
->	<x xmlns="http://jabber.org/protocol/muc">
->		<password>ojngjghsjfha</password>
->		<history maxchars="0"/>
->	</x>
->	<error code="401" type="auth">
->		<not-authorized xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
->		<text xmlns="urn:ietf:params:xml:ns:xmpp-stanzas">Incorrect password</text>
->	</error>
->	<x xmlns="http://jabber.org/protocol/muc#user">
->		<item/>
->	</x>
->	<nick xmlns="http://jabber.org/protocol/nick"/>
-></presence>
+`<presence from="configmaster@conference.pulse/w10-1-rah_9c" to="conf0iaujoggrr@pulse/conf6t0axve0fo" type="error" xml:lang="en">`
+	`<x xmlns="http://jabber.org/protocol/muc">`
+		`<password>ojngjghsjfha</password>`
+		`<history maxchars="0"/>`
+	`</x>`
+	`<error code="401" type="auth">`
+		`<not-authorized xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>`
+		`<text xmlns="urn:ietf:params:xml:ns:xmpp-stanzas">Incorrect password</text>`
+	`</error>`
+	`<x xmlns="http://jabber.org/protocol/muc#user">`
+		`<item/>`
+	`</x>`
+	`<nick xmlns="http://jabber.org/protocol/nick"/>`
+`</presence>`
 
 This usually happens when a server has been migrated and the initial configuration does not have the same password.
 Make sure the password in ejabberd.yml in the following section is correct: _mod_muc / default_room_options / password_
