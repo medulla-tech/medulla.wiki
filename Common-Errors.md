@@ -81,7 +81,9 @@ This usually happens when a server has been migrated and the initial configurati
 Make sure the password in ejabberd.yml in the following section is correct: _mod_muc / default_room_options / password_
 To resolve it, stop mmc-agent and destroy the room named configmaster
 >systemctl stop mmc-agent
+
 >ejabberdctl destroy_room configmaster conference.pulse
+
 >systemctl start mmc-agent
 
 ***
