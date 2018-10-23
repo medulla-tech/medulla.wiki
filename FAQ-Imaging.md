@@ -32,11 +32,21 @@ You need to change the file size of each file generated to 500 or 1000. The defa
 
 **<a name="unlink-imaging"></a>Unlink an imaging server from an entity**
 
-Connect to the imaging database
-> mysql imaging
-> MariaDB [imaging]> select id,name,url,associated,fk_entity from ImagingServer;
-> +----+----------------------+---------------------------------------+------------+-----------+
-> | id | name                 | url                                   | associated | fk_entity |
-> +----+----------------------+---------------------------------------+------------+-----------+
-> |  1 | Local imaging server | https://192.168.56.2:9990/imaging_api |          1 |         1 |
-> +----+----------------------+---------------------------------------+------------+-----------+
+Connect to the imaging database and show the imaging servers configured
+<pre>root@pulse01:~# mysql imaging
+MariaDB [imaging]> SELECT id,name,url,associated,fk_entity FROM ImagingServer;<br>
++----+----------------------+---------------------------------------+------------+-----------+
+| id | name                 | url                                   | associated | fk_entity |
++----+----------------------+---------------------------------------+------------+-----------+
+|  1 | Local imaging server | https://192.168.56.2:9990/imaging_api |          1 |         1 |
++----+----------------------+---------------------------------------+------------+-----------+</pre>
+
+To unlink Local imaging server (id=1) from entity 1 (fk_entity=1):
+<pre>MariaDB [imaging]> UPDATE ImagingServer SET associated=0 WHERE id=1;
+
+MariaDB [imaging]> SELECT id,name,url,associated,fk_entity FROM ImagingServer;
++----+----------------------+---------------------------------------+------------+-----------+
+| id | name                 | url                                   | associated | fk_entity |
++----+----------------------+---------------------------------------+------------+-----------+
+|  1 | Local imaging server | https://192.168.56.2:9990/imaging_api |          0 |         1 |
++----+----------------------+---------------------------------------+------------+-----------+</pre>
