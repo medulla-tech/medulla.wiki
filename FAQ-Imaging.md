@@ -33,10 +33,10 @@ You need to change the file size of each file generated to 500 or 1000. The defa
 **<a name="unlink-imaging"></a>Unlink an imaging server from an entity**
 
 Connect to the imaging database
-`mysql imaging`
-`MariaDB [imaging]> select id,name,url,associated,fk_entity from ImagingServer;`
-`+----+----------------------+---------------------------------------+------------+-----------+`
-`| id | name                 | url                                   | associated | fk_entity |`
-`+----+----------------------+---------------------------------------+------------+-----------+`
-`|  1 | Local imaging server | https://192.168.56.2:9990/imaging_api |          1 |         1 |`
-`+----+----------------------+---------------------------------------+------------+-----------+`
+> `mysql imaging`
+> `MariaDB [imaging]> select id,name,url,associated,fk_entity from ImagingServer;`
+> `+----+----------------------+---------------------------------------+------------+-----------+`
+> `| id | name                 | url                                   | associated | fk_entity |`
+> `+----+----------------------+---------------------------------------+------------+-----------+`
+> `|  1 | Local imaging server | https://192.168.56.2:9990/imaging_api |          1 |         1 |`
+> `+----+----------------------+---------------------------------------+------------+-----------+`
