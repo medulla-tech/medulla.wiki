@@ -61,6 +61,7 @@ Pulse cannot access GLPI's REST API. To find out what exactly the problem is:
 ***
 
 **<a name="xmpp-incorrect-password"></a>XMPP incorrect password error**
+
 Machine agent does not configure itself and an error of the following type occurs in xmpp-agent.log
 
 `<presence from="configmaster@conference.pulse/w10-1-rah_9c" to="conf0iaujoggrr@pulse/conf6t0axve0fo" type="error" xml:lang="en">`
@@ -90,6 +91,7 @@ To resolve it, stop mmc-agent and destroy the room named configmaster
 ***
 
 **<a name="error-xmpp-guacamoleconf"></a>ERROR   Executing plugin guacamoleconf No module named plugin_guacamoleconf**
+
 mmc-agent.log shows the above log. This means that the relay server is not running. To check this, run the following SQL query on xmppmaster:
 >SELECT * FROM xmppmaster.machines WHERE jid LIKE 'rs%';
 When a relay server is present, the query should list it.
