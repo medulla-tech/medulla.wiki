@@ -4,6 +4,7 @@
 - [Error -3 while decompressing: incorrect header check](#error-incorrect-header)
 - [Traceback while deleting a machine: local variable 'sessionwebservice' referenced before assignment](#error-session-webservice)
 - [XMPP incorrect password error](#xmpp-incorrect-password)
+- [ERROR   Executing plugin guacamoleconf No module named plugin_guacamoleconf](#error-xmpp-guacamoleconf)
 
 
 ***
@@ -87,3 +88,9 @@ To resolve it, stop mmc-agent and destroy the room named configmaster
 >systemctl start mmc-agent
 
 ***
+
+**<a name="error-xmpp-guacamoleconf"></a>ERROR   Executing plugin guacamoleconf No module named plugin_guacamoleconf**
+mmc-agent.log shows the above log. This means that the relay server is not running. To check this, run the following SQL query on xmppmaster:
+>SELECT * FROM xmppmaster.machines WHERE jid LIKE 'rs%';
+When a relay server is present, the query should list it.
+Check the xmpp-agent.log on the relay server to determine the cause.
