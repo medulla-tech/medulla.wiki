@@ -93,7 +93,7 @@ To resolve it, stop mmc-agent and destroy the room named configmaster
 **<a name="error-xmpp-guacamoleconf"></a>ERROR   Executing plugin guacamoleconf No module named plugin_guacamoleconf**
 
 mmc-agent.log shows the above log. This means that the relay server is not running. To check this, run the following SQL query on xmppmaster:
->SELECT * FROM xmppmaster.machines WHERE jid LIKE 'rs%';
+>SELECT * FROM xmppmaster.machines WHERE agenttype='relayserver';
 
 When a relay server is present, the query should list it.
 Check the xmpp-agent.log on the relay server to determine the cause.
